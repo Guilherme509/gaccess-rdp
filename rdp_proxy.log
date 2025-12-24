@@ -1,0 +1,508 @@
+2025-04-12 11:00:37,343 - RDPProxy - ERROR - Server error: configure() takes 1 positional argument but 2 were given
+2025-04-12 11:00:37,343 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:00:37,343 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:21:49,977 - root - WARNING - Error Parsing PyRDP Configuraton - 'vars'
+2025-04-12 11:21:49,978 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:21:49,978 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:21:49,978 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:39:43,778 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:39:43,781 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:39:45,887 - root - WARNING - Error Parsing PyRDP Configuraton - 'vars'
+2025-04-12 11:39:45,887 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:39:45,887 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:39:45,887 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:39:50,360 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:39:50,360 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:40:14,491 - root - WARNING - Error Parsing PyRDP Configuraton - 'vars'
+2025-04-12 11:40:14,491 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:40:14,492 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:40:14,492 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:41:29,038 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:41:29,038 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:41:30,041 - root - WARNING - Error Parsing PyRDP Configuraton - [Errno 2] No such file or directory: 'pyrdp_output/logs'
+2025-04-12 11:41:30,042 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:41:30,042 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:41:30,042 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:42:58,398 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:42:58,399 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:43:02,271 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:43:02,271 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:43:02,271 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:43:02,271 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:44:49,638 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:44:49,640 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:44:50,532 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:44:50,532 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:44:50,533 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:44:50,533 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:44:53,611 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:44:53,611 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:44:59,122 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:44:59,122 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:44:59,122 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:44:59,122 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:45:48,601 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:45:48,601 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:45:48,601 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:45:48,601 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:45:48,602 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:45:48,602 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:45:48,602 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:45:50,995 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:45:50,995 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:45:51,000 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:45:51,001 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:45:51,001 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:45:51,001 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:45:51,001 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:46:25,077 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'compact'
+2025-04-12 11:46:25,078 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:46:25,078 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:46:25,078 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:46:25,078 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:46:25,078 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:46:25,078 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:47:25,145 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:47:25,145 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:47:25,145 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:47:25,145 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:47:25,145 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:47:25,145 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:47:25,145 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:48:05,795 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'compact'
+2025-04-12 11:48:05,795 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:48:05,795 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:48:05,795 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:48:05,795 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:48:05,796 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:48:05,796 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:48:12,982 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure handler 'connections'
+2025-04-12 11:48:12,982 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:48:12,982 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:48:12,982 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:48:12,983 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:48:12,983 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:48:12,984 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:50:37,701 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:50:37,701 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:50:37,701 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:50:37,701 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:50:37,701 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:50:37,701 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:50:37,702 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:51:23,645 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:51:23,645 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:51:23,645 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:51:23,645 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:51:23,646 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:51:23,646 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:51:23,646 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:51:31,656 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:51:31,656 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:51:31,657 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:51:31,657 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:51:31,657 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:51:31,657 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:51:31,657 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:54:16,110 - root - WARNING - Error Parsing PyRDP Configuraton - '%' must be followed by '%' or '(', found: '%'
+2025-04-12 11:54:16,110 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:54:16,110 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:54:16,110 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:54:16,110 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:54:16,111 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:54:16,111 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:54:26,581 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:54:26,581 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:54:26,581 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:54:26,581 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:54:26,581 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:54:26,581 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:54:26,582 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:55:41,260 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:55:41,260 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:55:41,260 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:55:41,260 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:55:41,261 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:55:41,261 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:55:41,261 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:56:12,323 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:56:12,323 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:56:12,323 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:56:12,323 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:56:12,323 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:56:12,324 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:56:12,324 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:56:17,524 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 11:56:17,524 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:56:17,524 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:56:17,525 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:56:17,525 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:56:17,525 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:56:17,525 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:56:31,790 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure handler 'connections'
+2025-04-12 11:56:31,790 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:56:31,790 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:56:31,791 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:56:31,791 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:56:31,791 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:56:31,791 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:59:04,126 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure handler 'connections'
+2025-04-12 11:59:04,127 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 11:59:04,127 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 11:59:04,127 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 11:59:04,127 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 11:59:04,127 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 11:59:04,127 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:00:08,020 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure handler 'connections'
+2025-04-12 12:00:08,020 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:00:08,020 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:00:08,020 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:00:08,021 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:00:08,021 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:00:08,021 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:00:13,278 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure handler 'connections'
+2025-04-12 12:00:13,278 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:00:13,278 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:00:13,278 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:00:13,278 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:00:13,279 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:00:13,279 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:00:18,424 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure handler 'crawl_json'
+2025-04-12 12:00:18,424 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:00:18,424 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:00:18,424 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:00:18,425 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:00:18,425 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:00:18,425 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:02:36,989 - root - WARNING - Error Parsing PyRDP Configuraton - [Errno 2] No such file or directory: 'pyrdp_output/logs'
+2025-04-12 12:02:36,989 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:02:36,989 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:02:36,989 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:02:36,989 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:02:36,989 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:02:36,990 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:03:08,306 - RDPProxy - ERROR - Server error: 'ConfigParser' object has no attribute 'output_dir'
+2025-04-12 12:03:08,306 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:03:08,306 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:03:42,003 - RDPProxy - ERROR - Server error: 'output_dir'
+2025-04-12 12:03:42,003 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:03:42,003 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:03:55,467 - RDPProxy - ERROR - Server error: 'output_dir'
+2025-04-12 12:03:55,467 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:03:55,467 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:04:51,471 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'default'
+2025-04-12 12:04:51,472 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:04:51,472 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:04:51,472 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:04:51,472 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:04:51,472 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:04:51,472 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:05:29,209 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure formatter 'compact'
+2025-04-12 12:05:29,209 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:05:29,209 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:05:29,209 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:05:29,209 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:05:29,209 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:05:29,209 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:05:36,694 - root - WARNING - Error Parsing PyRDP Configuraton - Unable to configure handler 'connections'
+2025-04-12 12:05:36,694 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:05:36,695 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:05:36,695 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:05:36,695 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:05:36,695 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:05:36,695 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:10:17,495 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:10:17,496 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:10:17,496 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:10:17,497 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:10:17,497 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:10:17,497 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:10:38,972 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:10:38,972 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:10:38,972 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:10:38,972 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:10:38,972 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:10:38,972 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:10:46,223 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:10:46,223 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:10:46,223 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:10:46,223 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:10:46,223 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:10:46,223 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:10:57,344 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3389
+2025-04-12 12:10:57,344 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:10:57,344 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:10:57,344 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3389: [Errno 98] Address already in use.
+2025-04-12 12:10:57,344 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:10:57,344 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:11:12,420 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-12 12:11:12,420 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:11:12,420 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:11:14,969 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:11:14,969 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-12 12:17:14,542 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-12 12:17:14,542 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-12 12:17:14,542 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-12 12:17:37,694 - pyrdp.mitm.connections.tcp - INFO - New client connected from 127.0.0.1:40444
+2025-04-12 12:17:37,695 - pyrdp.mitm.connections.x224 - INFO - Cookie: mstshash=admin
+2025-04-12 12:19:05,183 - pyrdp.mitm.connections.tcp - INFO - Client connection closed. Connection was closed cleanly.
+2025-04-12 12:19:05,183 - pyrdp.mitm.connections.tcp - INFO - Connection report: report: 1.0, connectionTime: 87.4887855052948, totalInput: 0, totalOutput: 0, replayFilename: rdp_replay_20250412_12-17-37_693_friendly_yalow_6641115.pyrdp
+2025-04-13 10:05:33,990 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:05:33,991 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:05:33,991 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:05:49,067 - RDPProxy - INFO - Bla bla bla
+2025-04-13 10:05:49,067 - pyrdp.mitm.connections.tcp - INFO - New client connected from 127.0.0.1:35770
+2025-04-13 10:05:49,068 - pyrdp.mitm.connections.x224 - INFO - Cookie: mstshash=admin
+2025-04-13 10:05:55,214 - pyrdp.mitm.connections.tcp - INFO - Client connection closed. Connection was closed cleanly.
+2025-04-13 10:05:55,214 - pyrdp.mitm.connections.tcp - INFO - Connection report: report: 1.0, connectionTime: 6.1461100578308105, totalInput: 0, totalOutput: 0, replayFilename: rdp_replay_20250413_10-05-49_67_gallant_einstein_2426388.pyrdp
+2025-04-13 10:06:00,484 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:06:00,485 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:06:57,081 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:06:57,082 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:06:57,082 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:07:02,882 - RDPProxy - INFO - <pyrdp.layer.tcp.TwistedTCPLayer object at 0x7f9e1d17d130>
+2025-04-13 10:07:02,883 - RDPProxy - INFO - {'log': <SessionLogger pyrdp.mitm.connections.tcp (INFO)>, 'next': <pyrdp.layer.segmentation.SegmentationLayer object at 0x7f9e1d17d370>, 'observer': <pyrdp.core.observer.CompositeObserver object at 0x7f9e1d17cf80>, 'eventEngine': <pyrdp.core.event.EventEngine object at 0x7f9e1d17d460>, 'previous': None, 'mainParser': <pyrdp.parser.tcp.TCPParser object at 0x7f9e1d269e80>, 'connectedEvent': <asyncio.locks.Event object at 0x7f9e1d17d700 [unset]>, 'logSSLRequired': False}
+2025-04-13 10:07:02,883 - pyrdp.mitm.connections.tcp - INFO - New client connected from 127.0.0.1:53548
+2025-04-13 10:07:02,884 - pyrdp.mitm.connections.x224 - INFO - Cookie: mstshash=admin
+2025-04-13 10:08:22,341 - pyrdp.mitm.connections.tcp - INFO - Client connection closed. Connection was closed cleanly.
+2025-04-13 10:08:22,344 - pyrdp.mitm.connections.tcp - INFO - Connection report: report: 1.0, connectionTime: 79.45548629760742, totalInput: 0, totalOutput: 0, replayFilename: rdp_replay_20250413_10-07-02_882_vigilant_dubinsky_4492471.pyrdp
+2025-04-13 10:13:51,814 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:13:51,815 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:22:35,854 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:22:35,855 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:22:35,855 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:22:42,441 - RDPProxy - INFO - <pyrdp.layer.tcp.TwistedTCPLayer object at 0x7f77686d95b0>
+2025-04-13 10:22:42,441 - RDPProxy - INFO - {'log': <SessionLogger pyrdp.mitm.connections.tcp (INFO)>, 'next': <pyrdp.layer.segmentation.SegmentationLayer object at 0x7f7768a05cd0>, 'observer': <pyrdp.core.observer.CompositeObserver object at 0x7f77686d9bb0>, 'eventEngine': <pyrdp.core.event.EventEngine object at 0x7f77686d9d90>, 'previous': None, 'mainParser': <pyrdp.parser.tcp.TCPParser object at 0x7f77689b23f0>, 'connectedEvent': <asyncio.locks.Event object at 0x7f77686d9550 [unset]>, 'logSSLRequired': False, '_rdp': <pyrdp.mitm.RDPMITM.RDPMITM object at 0x7f77686d9340>}
+2025-04-13 10:24:57,936 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:24:57,936 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:25:07,364 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:25:07,364 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:25:07,364 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:25:13,062 - RDPProxy - INFO - <pyrdp.layer.tcp.TwistedTCPLayer object at 0x7fb1df231d30>
+2025-04-13 10:25:13,062 - RDPProxy - INFO - {'log': <SessionLogger pyrdp.mitm.connections.tcp (INFO)>, 'next': <pyrdp.layer.segmentation.SegmentationLayer object at 0x7fb1df232570>, 'observer': <pyrdp.core.observer.CompositeObserver object at 0x7fb1df232180>, 'eventEngine': <pyrdp.core.event.EventEngine object at 0x7fb1df2324e0>, 'previous': None, 'mainParser': <pyrdp.parser.tcp.TCPParser object at 0x7fb1df4fe990>, 'connectedEvent': <asyncio.locks.Event object at 0x7fb1df231cd0 [unset]>, 'logSSLRequired': False, '_rdp': <pyrdp.mitm.RDPMITM.RDPMITM object at 0x7fb1df231ac0>}
+2025-04-13 10:25:13,063 - pyrdp.mitm.connections.tcp - INFO - New client connected from 127.0.0.1:58024
+2025-04-13 10:25:13,063 - pyrdp.mitm.connections.x224 - INFO - Cookie: mstshash=admin
+2025-04-13 10:25:13,163 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:13,163 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:13,664 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:13,665 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:14,166 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:14,166 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:14,667 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:14,667 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:15,168 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:15,169 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:15,670 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:15,670 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:16,171 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:16,172 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:16,673 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:16,673 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:17,174 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:17,175 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:17,676 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:17,677 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:18,178 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:18,178 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:18,680 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:18,680 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:19,182 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:19,182 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:19,683 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:19,683 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:20,184 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:20,185 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:23,618 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:23,618 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:24,119 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:24,120 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:24,621 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:24,621 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:25,122 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:25,123 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:25,624 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:25,624 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:26,125 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:26,126 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:26,627 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:26,627 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:27,128 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:27,129 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:27,630 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:27,631 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:28,132 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:28,133 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:28,634 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:28,634 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:29,135 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:29,136 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:29,636 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:29,637 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:30,138 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:30,139 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:30,640 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:30,640 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:31,141 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:31,141 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:31,642 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:31,643 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:32,144 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:32,145 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:32,646 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:32,646 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:33,147 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:33,148 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:33,649 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:33,649 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:34,151 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:34,151 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:34,652 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:34,652 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:35,153 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:35,154 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:35,655 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:35,655 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:36,156 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:36,157 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:36,664 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:36,665 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:37,166 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:37,167 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:37,668 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:37,668 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:38,169 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:38,170 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:38,671 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:38,671 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:39,172 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:39,172 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:39,673 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:39,673 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:40,174 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:40,174 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:40,675 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:40,676 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:41,177 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:41,178 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:41,685 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:41,685 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:42,186 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:42,186 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:42,687 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:42,687 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:43,189 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:43,189 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:43,690 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:43,691 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:44,192 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:44,192 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:44,693 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:44,693 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:45,194 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:45,194 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:45,695 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:45,696 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:46,197 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:46,198 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:46,398 - pyrdp.mitm.connections.tcp - INFO - Client connection closed. Connection was closed cleanly.
+2025-04-13 10:25:46,399 - pyrdp.mitm.connections.tcp - INFO - Connection report: report: 1.0, connectionTime: 33.335116147994995, totalInput: 0, totalOutput: 0, replayFilename: rdp_replay_20250413_10-25-13_62_gracious_panini_3932794.pyrdp
+2025-04-13 10:25:46,704 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:46,705 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:47,206 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:47,206 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:47,707 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:47,708 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:48,209 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:48,210 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:48,711 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:48,711 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:49,213 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:49,213 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:49,714 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:49,714 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:50,215 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:50,216 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:50,717 - RDPProxy - INFO - Setting up authentication hook
+2025-04-13 10:25:50,718 - RDPProxy - INFO - Security layer not ready yet, scheduling retry
+2025-04-13 10:25:50,767 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:25:50,767 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:27:55,794 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:27:55,794 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:27:55,794 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:29:42,195 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:29:42,196 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:29:42,196 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:29:42,196 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3390: [Errno 98] Address already in use.
+2025-04-13 10:29:42,196 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:29:42,196 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:29:44,475 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:29:44,475 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:29:44,475 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:29:44,475 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3390: [Errno 98] Address already in use.
+2025-04-13 10:29:44,476 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:29:44,476 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:29:55,398 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:29:55,398 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:37:21,676 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:37:21,677 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:37:21,677 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:37:22,290 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:37:22,290 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:37:36,557 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:37:36,557 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:37:36,557 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:37:46,917 - RDPProxy - INFO - <pyrdp.layer.tcp.TwistedTCPLayer object at 0x7f8360ae9850>
+2025-04-13 10:37:46,917 - RDPProxy - INFO - {'log': <SessionLogger pyrdp.mitm.connections.tcp (INFO)>, 'next': <pyrdp.layer.segmentation.SegmentationLayer object at 0x7f8360ae9dc0>, 'observer': <pyrdp.core.observer.CompositeObserver object at 0x7f8360ae9670>, 'eventEngine': <pyrdp.core.event.EventEngine object at 0x7f8360ae9880>, 'previous': None, 'mainParser': <pyrdp.parser.tcp.TCPParser object at 0x7f8360dca540>, 'connectedEvent': <asyncio.locks.Event object at 0x7f8360ddf320 [unset]>, 'logSSLRequired': False, '_rdp': <__main__.DynamicAuthRDPMITM object at 0x7f8360ae9400>}
+2025-04-13 10:37:46,918 - pyrdp.mitm.connections.tcp - INFO - New client connected from 127.0.0.1:46620
+2025-04-13 10:37:46,918 - pyrdp.mitm.connections.x224 - INFO - Cookie: mstshash=admin
+2025-04-13 10:38:32,640 - pyrdp.mitm.connections.tcp - INFO - Client connection closed. Connection was closed cleanly.
+2025-04-13 10:38:32,641 - pyrdp.mitm.connections.tcp - INFO - Connection report: report: 1.0, connectionTime: 45.72228980064392, totalInput: 0, totalOutput: 0, replayFilename: rdp_replay_20250413_10-37-46_917_reverent_roentgen_5598054.pyrdp
+2025-04-13 10:41:07,037 - RDPProxy - INFO - DynamicTargetRDPProxy initialized
+2025-04-13 10:41:07,037 - RDPProxy - INFO - DynamicAuthMITMServerFactory initialized
+2025-04-13 10:41:07,037 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:41:07,037 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:41:07,037 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:41:07,038 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3390: [Errno 98] Address already in use.
+2025-04-13 10:41:07,038 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:41:07,038 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:41:20,078 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:41:20,078 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:41:26,232 - RDPProxy - INFO - DynamicTargetRDPProxy initialized
+2025-04-13 10:41:26,232 - RDPProxy - INFO - DynamicAuthMITMServerFactory initialized
+2025-04-13 10:41:26,232 - RDPProxy - INFO - Dynamic Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:41:26,232 - RDPProxy - INFO - Authenticated users can specify targets using alternate shell:
+2025-04-13 10:41:26,233 - RDPProxy - INFO - psm /u target_username /a target_address[:port] /c PSM-RDP
+2025-04-13 10:41:26,815 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:41:26,815 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:42:36,712 - RDPProxy - DEBUG - SimpleTargetRDPProxy initialized
+2025-04-13 10:42:36,713 - RDPProxy - DEBUG - SimpleTargetMITMServerFactory initialized
+2025-04-13 10:42:36,713 - RDPProxy - INFO - Simple Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:42:36,713 - RDPProxy - INFO - All connections will be forwarded to 192.168.1.100:3389
+2025-04-13 10:43:52,816 - RDPProxy - DEBUG - SimpleTargetRDPProxy initialized
+2025-04-13 10:43:52,816 - RDPProxy - DEBUG - SimpleTargetMITMServerFactory initialized
+2025-04-13 10:43:52,816 - RDPProxy - INFO - Simple Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:43:52,817 - RDPProxy - INFO - All connections will be forwarded to 192.168.1.100:3389
+2025-04-13 10:43:52,817 - RDPProxy - ERROR - Server error: Couldn't listen on 0.0.0.0:3390: [Errno 98] Address already in use.
+2025-04-13 10:43:52,817 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:43:52,817 - RDPProxy - INFO - RDP Proxy stopped
+2025-04-13 10:45:30,822 - RDPProxy - DEBUG - SimpleTargetRDPProxy initialized
+2025-04-13 10:45:30,822 - RDPProxy - DEBUG - SimpleTargetMITMServerFactory initialized
+2025-04-13 10:45:30,822 - RDPProxy - INFO - Simple Target RDP Proxy started on 0.0.0.0:3390
+2025-04-13 10:45:30,822 - RDPProxy - INFO - All connections will be forwarded to 192.168.1.100:3389
+2025-04-13 10:45:48,441 - RDPProxy - DEBUG - Building protocol for IPv4Address(type='TCP', host='127.0.0.1', port=60734)
+2025-04-13 10:45:48,708 - RDPProxy - DEBUG - SimpleTargetRDPMITM initialized
+2025-04-13 10:45:48,709 - RDPProxy - DEBUG - Pre-set target to 192.168.1.100:3389
+2025-04-13 10:45:48,709 - pyrdp.mitm.connections.tcp - INFO - New client connected from 127.0.0.1:60734
+2025-04-13 10:45:48,710 - pyrdp.mitm.connections.x224 - INFO - Cookie: mstshash=admin
+2025-04-13 10:45:48,711 - asyncio - DEBUG - Using selector: EpollSelector
+2025-04-13 10:45:48,713 - pyrdp.mitm.connections.client.x224 - DEBUG - Received X224ConnectionRequestPDU{'payload': b'Cookie: mstshash=admin\r\n\x01\x00\x08\x00\x0b\x00\x00\x00', 'header': <X224PDUType.X224_TPDU_CONNECTION_REQUEST: 14>, 'credit': 0, 'destination': 0, 'source': 0, 'options': 0}
+2025-04-13 10:47:39,840 - RDPProxy - DEBUG - Building protocol for IPv4Address(type='TCP', host='127.0.0.1', port=60554)
+2025-04-13 10:47:40,346 - RDPProxy - DEBUG - SimpleTargetRDPMITM initialized
+2025-04-13 10:47:40,347 - RDPProxy - DEBUG - Pre-set target to 192.168.1.100:3389
+2025-04-13 10:47:40,347 - pyrdp.mitm.connections.tcp - INFO - New client connected from 127.0.0.1:60554
+2025-04-13 10:47:40,348 - pyrdp.mitm.connections.x224 - INFO - Cookie: mstshash=admin
+2025-04-13 10:47:40,348 - pyrdp.mitm.connections.client.x224 - DEBUG - Received X224ConnectionRequestPDU{'payload': b'Cookie: mstshash=admin\r\n\x01\x00\x08\x00\x0b\x00\x00\x00', 'header': <X224PDUType.X224_TPDU_CONNECTION_REQUEST: 14>, 'credit': 0, 'destination': 0, 'source': 0, 'options': 0}
+2025-04-13 11:00:48,131 - pyrdp.mitm.connections.tcp - INFO - Client connection closed. Connection was closed cleanly.
+2025-04-13 11:00:48,134 - pyrdp.mitm.connections.tcp - INFO - Connection report: report: 1.0, connectionTime: 899.4207677841187, totalInput: 0, totalOutput: 0, replayFilename: rdp_replay_20250413_10-45-48_708_sharp_darwin_4105329.pyrdp
+2025-04-13 11:02:39,534 - pyrdp.mitm.connections.tcp - INFO - Client connection closed. Connection was closed cleanly.
+2025-04-13 11:02:39,534 - pyrdp.mitm.connections.tcp - INFO - Connection report: report: 1.0, connectionTime: 899.1861352920532, totalInput: 0, totalOutput: 0, replayFilename: rdp_replay_20250413_10-47-40_345_determined_benz_5978192.pyrdp

@@ -1,0 +1,10 @@
+pyrdp
+cryptography
+twisted
+pyasn1
+pyopenssl
+pillow
+pycryptodome
+appdirs
+namesgenerator
+service-identity
